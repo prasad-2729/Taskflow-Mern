@@ -1,3 +1,11 @@
+You got the `README.md` uploaded, though pasting directly from the rendered view stripped the Markdown formatting—so GitHub shows plain text with words like `Bash`, `Code snippet`, and a doubled `git clone [https://...](https://...)` link instead of clean headings and code blocks.
+
+To make it render sharply on GitHub:
+
+1. Click the **pencil (Edit) icon** at the top-right corner of the README box.
+2. Delete everything inside, and paste the **raw Markdown** using the **copy button** on the top-right corner of the code block below (that keeps the `#`, `**`, and ````` symbols intact):
+
+```markdown
 # TaskFlow — Role-Based Task Management App (MERN)
 
 TaskFlow is a full-stack task management web application built with the **MERN stack** (MongoDB Atlas, Express.js, React with Vite, and Node.js). It features secure JWT authentication, role-based access control (Admin vs. User), full CRUD task management, and a modern, responsive dashboard.
@@ -40,30 +48,53 @@ taskflow-mern/
 ├── .gitignore
 └── README.md
 
-Local Setup
-1. Clone the repository
-Bash
-git clone [https://github.com/prasad-2729/Taskflow-Mern.git](https://github.com/prasad-2729/Taskflow-Mern.git)
+```
+
+## Local Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/prasad-2729/Taskflow-Mern.git
 cd Taskflow-Mern
-2. Backend Setup
-Bash
+
+```
+
+### 2. Backend Setup
+
+```bash
 cd backend
 npm install
-Create a .env file inside backend/:
 
-Code snippet
+```
+
+Create a `.env` file inside `backend/`:
+
+```env
 MONGO_URI=your_mongodb_atlas_connection_string
 JWT_SECRET=your_secret_key
 PORT=5000
+
+```
+
 Start the backend server:
 
-Bash
+```bash
 npm run dev
-3. Frontend Setup
+
+```
+
+### 3. Frontend Setup
+
 Open a new terminal:
 
-Bash
+```bash
 cd frontend
 npm install
 npm run dev
-Open http://localhost:5173 in your browser.
+
+```
+
+Open **`http://localhost:5173`** in your browser.
+
+
